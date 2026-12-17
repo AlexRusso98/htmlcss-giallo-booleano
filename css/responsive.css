@@ -1,1 +1,79 @@
 /* Soluzione qui */
+
+
+@media screen and (min-width: 576px) {
+    .presentation img {
+        float: left;
+        margin-right: 20px
+    }
+
+    .social-networks button {
+        flex-grow: 1;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    #topbar {
+        justify-content: flex-start;
+    }
+
+    main {
+        padding: 60px;
+    }
+
+    .recipe-origin {
+        display: contents;
+    }
+
+    .recipe-name {
+        font-size: 30px;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .quick-notes li {
+        min-width: calc(100% / 3);
+    }
+
+
+    .ads {
+        display: block;
+    }
+
+}
+
+@media screen and (min-width: 992px) {
+    .recipe-name {
+        font-size: 40px;
+    }
+
+    .quick-notes ul {
+        display: block;
+    }
+
+    .recipe-card {
+        display: flex;
+    }
+
+    .recipe-video {
+        max-height: 400px;
+        width: 70%;
+    }
+
+    .recipe-info {
+        flex-grow: 1;
+    }
+
+    .social-networks .label {
+        display: contents;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        text-align: start;
+    }
+}
